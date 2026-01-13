@@ -48,7 +48,7 @@ class ProfileScreen extends StatelessWidget {
               Icon(Icons.phone, size: 16, color: Colors.grey),
               SizedBox(width: 8),
               Text(
-                '+917739679630',
+                '+91XXXXXXXXXX',
                 style: TextStyle(
                   fontSize: 16,
                   color: Colors.grey[700],
